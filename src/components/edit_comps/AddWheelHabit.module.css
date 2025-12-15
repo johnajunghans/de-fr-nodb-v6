@@ -1,0 +1,111 @@
+.wrapper {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.wrapper h3 {
+    width: 75%;
+    text-align: center;
+    margin: 0;
+    padding: 0.75em 0 1em;
+    background-color: var(--theme-purple);
+    color: var(--theme-yellow);
+    border-radius: 0 0 10px 10px;
+}
+
+.form {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5em;
+    margin: 1em;
+    padding: 0.5em 1em;
+    background-color: var(--theme-purple);
+    border: 2px solid var(--theme-purple);
+    border-radius: 10px;
+}
+
+.form select {
+    width: 100%;
+    font-size: 1em;
+    padding: 0.25em;
+    border-radius: 5px;
+}
+
+/* .form button {
+    width: 75%;
+} */
+
+.timeWrappers{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.25em;
+    border: 2px solid var(--theme-yellow);
+    border-radius: 20px;
+}
+
+.timeWrappers span {
+    padding-left: 0.5em;
+    font-size: 1em;
+    font-weight: 600;
+    color: var(--theme-yellow);
+}
+
+.timeWrappers input {
+    border-radius: 0 20px 20px 0;
+    background-image: var(--white-paper-img);
+}
+
+.buttonWrapper {
+    display: flex;
+    gap: 0.75em;
+}
+
+.formSubmitButton {
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+    padding: 0.15em;
+    border-radius: 5px;
+}
+
+.formSubmitButton:hover {
+    background-color: rgba(255,255,255,0.15);
+}
+
+.deleteButtonWrapper {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    border: solid 2px var(--theme-yellow);
+    border-radius: 10px;
+    padding: 0.25em;
+    overflow: hidden;
+    transition: 0.5s;
+}
+
+.deleteButtonWrapper div {
+    margin: 0;
+    border-radius: 5px;
+    border: none;
+    overflow: hidden;
+    color: var(--theme-yellow);
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.deleteButtonWrapper div span {
+    padding: 0.25em;
+}
+
+.deleteButtonWrapper div span:hover {
+    background-color: rgba(255,255,255,0.25);
+}

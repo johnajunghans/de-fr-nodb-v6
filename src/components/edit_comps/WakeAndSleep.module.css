@@ -1,0 +1,38 @@
+.wakeAndSleep, .wakeAndSleepExp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    border: 2px solid var(--theme-yellow);
+    border-radius: 20px;
+    padding: 0;
+}
+
+.wakeAndSleep:hover, .wakeAndSleepExp img:hover {
+    background-color: rgba(255,255,255,0.15);
+}
+
+.wakeAndSleepExp img {
+    border-radius: 50%;
+}
+
+.wakeAndSleep img, .wakeAndSleepExp img {
+    margin: 0.25em;
+    cursor: pointer;
+}
+
+.inputWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0 20px 20px 0;
+    transition: width 0.5s;
+    overflow: hidden;
+}
+
+.wakeAndSleep input, .wakeAndSleepExp input {
+    border-radius: 0 20px 20px 0;
+    background-image: var(--white-paper-img);
+    border: none;
+    height: 100%;
+}

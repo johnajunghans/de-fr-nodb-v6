@@ -1,0 +1,186 @@
+.container {
+    border: 3px solid var(--theme-purple);
+    border-radius: 25px;
+    /* overflow: hidden; */
+}
+
+.wrapper {
+    margin: 1em;
+    width: 100%;
+}
+
+.addHabitHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--theme-purple);
+    height: 50px;
+    width: 100%;
+    gap: 1.25em;
+    padding: 0 0.75em;
+    transition: border 0.5s;
+}
+
+.addHabitWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    /* background-image: var(--parchment-img); */
+    background-color: var(--theme-canvas);
+    border-radius: 0 0 22px 22px;
+    overflow: hidden;
+    transition: height 0.5s;
+    gap: 1em;
+}
+
+.addHabitHeader h3 {
+    color: var(--theme-yellow);
+    text-align: center;
+    margin: 0;  
+}
+
+.headerButtons {
+    cursor: pointer;
+    padding: 3px;
+    border-radius: 5px;
+    z-index: 1;
+}
+
+.headerButtons:hover {
+    background-color: rgba(255,255,255,0.15);
+}
+
+button.headerButtons {
+    background-color: transparent;
+    border: none;
+}
+
+.form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.nameWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--theme-papyrus);
+    border-radius: 10px;
+    width: 80%;
+    height: 50px;
+    overflow: hidden;
+}
+
+.nameWrapperEndButtons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--theme-purple);
+    height: 100%;
+    width: 50px;
+}
+
+.nameWrapperEndButtons img {
+    width: 35px;
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.nameWrapperEndButtons img:hover {
+    background-color: rgba(255,255,255,0.15);
+}
+
+.nameInput {
+    background-color: transparent;
+    border: none;
+    font-size: 1.5em;
+    font-family: var(--primary-font);
+    text-align: center;
+    color: var(--theme-purple);
+}
+
+.nameInput:focus {
+    outline: none;
+}
+
+.descriptionWrapper {
+    display: flex;
+    width: 80%;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.descriptionHeader {
+    width: 100%;
+    background-color: var(--theme-purple);
+    padding: 0.5em;
+    text-align: center;
+    color: var(--theme-yellow);
+    font-size: 1.2em;
+}
+
+.descriptionInput {
+    width: 100%;
+    font-size: 1em;
+    font-family: 'Inter', sans-serif;
+    /* max-width: 100%;
+    min-width: 100%; */
+    resize: none;
+    border: none;
+    height: 100px;
+}
+
+.descriptionInput:focus {
+    outline: none;
+}
+
+.emojiWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: height 0.5s;
+    width: 358px;
+    overflow: hidden;
+}
+
+.buttonWrapper {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: row;
+    gap: 0.5em;    
+}
+
+.deleteHabit {
+    overflow: hidden;
+    transition: width 0.5s;
+}
+
+.deleteArrowWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid black;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: 0.5s;
+}
+
+.deleteArrowWrapper button {
+    height: 30px;
+    border-color: transparent;
+}
+
+.deleteArrowWrapper button:hover {
+    background-color: rgba(0,0,0,0.08);
+}
+
+

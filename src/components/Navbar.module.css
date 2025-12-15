@@ -1,0 +1,43 @@
+.wrapper {
+    background-color: #18171a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.logoWrapper {
+    display: flex;
+    align-items: center;
+    margin: 0.5em 0.25em 0;
+    cursor: pointer;
+}
+
+.logoWrapper img {
+    transition: 0.5s;
+}
+
+.linksWrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.75em;
+    margin-bottom: 0.5em;
+    flex-direction: column;
+}
+
+@media screen and (max-width: 1300px){
+    .wrapper {
+        min-height: 0;
+        flex-direction: row;
+    }
+
+    .linksWrapper {
+        flex-direction: row;
+        margin-bottom: 0;
+    }
+
+    .logoWrapper {
+        margin-top: 0;
+    }
+}

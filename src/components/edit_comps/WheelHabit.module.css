@@ -1,0 +1,81 @@
+.wheelContainer {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.svg {
+    position: absolute;
+    /* width: 700px;
+    height: 700px; */
+}
+
+.path {
+    stroke: var(--theme-purple);
+    stroke-width: 1;
+    fill: rgba(0,0,0,0.15);
+    cursor: pointer;
+    transition: fill 0.3s ease;
+}
+
+.path:hover {
+    fill: rgba(0,0,0,0.3);
+    stroke-width: 2;
+}
+
+.path:focus {
+    outline: none;
+}
+
+.text {
+    position: absolute;
+    transform-origin: center;
+    transform: rotate(45deg);
+}
+
+.nameWrapper {
+    position: absolute;
+    left: 5px;
+    transform-origin: center;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.nameText {
+    display: inline-block;
+    white-space: nowrap;
+    font-size: 14px;
+    color: var(--theme-purple);
+    padding: 0 5px;
+}
+
+.hourHand {
+    stroke: var(--theme-yellow);
+    stroke-width: 3;
+}
+
+/* Tooltip styles */
+.tooltip {
+    background-color: var(--theme-purple) !important;
+    opacity: 0.95 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2) !important;
+    padding: 0 !important;
+    max-width: 200px !important;
+    z-index: 1000 !important;
+}
+
+.tooltipContent {
+    padding: 10px;
+    color: white;
+    font-size: 14px;
+}
+
+.tooltipTitle {
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 5px;
+}

@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  /* COLORS */
+  /* --theme-purple: #524762; */
+  --theme-purple: #4d3546;
+  --theme-canvas: #c99868;
+  --theme-canvas-25: #c9986840;
+  --theme-canvas-50: #c9986880;
+  --theme-canvas-75: #c99868BF;
+  --theme-yellow: #EAFF00;
+  --theme-papyrus: #F9F8F4;
+  --theme-manilla: #E7C9A9;
+  /* IMAGES */
+  --white-paper-img: url(https://direct.limitlesswalls.com/cdn-cgi/image/quality=60/http://llw-magento-images-prod.s3.amazonaws.com/catalog/product/a/d/adobe-98734780_1.jpg);
+  --parchment-img: url(https://cdn.pixabay.com/photo/2015/12/03/08/50/paper-1074131__480.jpg);
+  --hardwood-table-img: url(https://media.istockphoto.com/id/924837582/photo/dark-old-wooden-planks-table-texture.jpg?s=170667a&w=0&k=20&c=33RMlAhvBZ5VMjtcwZFH6wSZREO3S4Vu66NdF1kjoHg=);
+  /* FONTS */
+  --primary-font: 'Philosopher', sans-serif;
+}
+
+body {
+  background-image: var(--hardwood-table-img);
+  font-family: var(--primary-font);
+}
+
+.global-wrapper {
+  /* background: var(--theme-papyrus); */
+  min-height: 100vh;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: row;
+  overflow: hidden;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* EDITOR OVERWRITES */
+
+.tox-tinymce {
+  border: none !important;
+}
+
+.tox-statusbar {
+  display: none !important;
+}
+
+.tox:not(.tox-tinymce-inline) .tox-editor-header {
+  padding: 0 !important;
+}
+
+.tox .tox-menubar {
+  background-color: var(--theme-purple) !important;
+  height: 50px !important;
+  align-items: center !important;
+}
+
+.tox .tox-menubar button span {
+  color: var(--theme-yellow) !important;
+  font-family: var(--primary-font) !important;
+  font-size: 1.2em !important;
+}
+
+.tox .tox-toolbar-overlord {
+  border: none !important;
+  background-color: var(--theme-purple) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.tox-edit-area__iframe {
+  background-image: var(--white-paper-img) !important;
+}
+
+/* EMOJI PICKER OVERRIDES */
+
+.EmojiPickerReact {
+  --epr-bg-color: var(--theme-purple) !important;
+  --epr-hover-bg-color: rgba(255,255,255,0.15) !important;
+}
+
+aside.EmojiPickerReact.epr-main {
+  border: none !important;
+}
+
+/* MEDIA QUERIES */
+
+@media screen and (max-width: 1300px) {
+  .global-wrapper {
+    flex-direction: column;
+  }
+}
